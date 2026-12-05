@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-body text-brand-ink antialiased; }
+  h1, h2, h3, h4 { @apply font-display uppercase; letter-spacing: 0.012em; line-height: 1.05; }
+  :focus-visible { outline: 2px solid #0A5FD8; outline-offset: 3px; border-radius: 4px; }
+  ::selection { background: #E31F29; color: #fff; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10; }
+  .focus-ring { @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue; }
+  /* Shapes from the reference design */
+  .hex { clip-path: polygon(25% 4%, 75% 4%, 100% 50%, 75% 96%, 25% 96%, 0 50%); }
+  .slant-a { clip-path: polygon(0 7%, 100% 0, 100% 93%, 0 100%); }
+  .slant-b { clip-path: polygon(0 0, 100% 7%, 100% 100%, 0 93%); }
+  .frame-angle { clip-path: polygon(0 0, 84% 0, 100% 50%, 84% 100%, 0 100%); }
+  .ribbon { clip-path: polygon(0 0, 100% 0, 96% 100%, 0 100%); }
+  .corner-tl { clip-path: polygon(0 0, 100% 0, 0 100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ping2 { animation: none !important; }
+}
