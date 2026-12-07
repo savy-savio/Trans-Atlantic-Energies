@@ -13,12 +13,11 @@ export const company = {
   legalName: 'TransAtlanticEnergies',
   brand: 'Shensol Oil',
   tagline: 'Premium Synthetic Engine Oil',
-    email: { value: 'Shedrachchinonso971@gmail.com' } as Field,
-  phone: { value: '08136852193' } as Field,
-  phoneAlt: { value: '09013308030' } as Field,
+  email: { value: 'info@transatlanticenergiesltd-ng.com' } as Field,
+  phone: { value: '09013308030' } as Field,
   address: { value: 'Gana Street, Maitama, Abuja FCT' } as Field,
   // hours: { value: 'Business hours to be supplied', placeholder: true } as Field,
-  whatsappNumber: { value: '2348136852193' } as Field,
+  whatsappNumber: { value: '2349013308030' } as Field,
   /** Set `href` to a real URL to activate each social link. */
   socials: [
     { id: 'facebook', label: 'Facebook', href: null as string | null },
@@ -28,7 +27,7 @@ export const company = {
   ],
 }
 
-export function whatsappLink(message = 'Hello Shensol Oil, I would like to make an enquiry.') {
+export function whatsappLink(message = 'Hello Trans-Atlantic Energies, I would like to make an enquiry.') {
   return `https://wa.me/${company.whatsappNumber.value}?text=${encodeURIComponent(message)}`
 }
 

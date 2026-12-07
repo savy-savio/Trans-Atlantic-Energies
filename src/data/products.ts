@@ -1,10 +1,10 @@
-import img1lBlack from '@/assets/products/1l-black.webp'
+// import img1lBlack from '@/assets/products/1l-black.webp'
 import img1lBlue from '@/assets/products/1l-blue.webp'
 import img4l from '@/assets/products/4l.webp'
 import img4l2050 from '@/assets/products/4l-20w50.webp'
 import img20l from '@/assets/products/20l.webp'
 import img25lBlack from '@/assets/products/25l-black.webp'
-import img25lWhite from '@/assets/products/25l-white.webp'
+// import img25lWhite from '@/assets/products/25l-white.webp'
 // import imgHalfDrum from '@/assets/products/half-drum.webp'
 import imgDrum100 from '@/assets/products/drum-100.webp'
 import imgDrum208 from '@/assets/products/drum-208.webp'
@@ -40,18 +40,6 @@ export interface Product {
 const printedBenefits = ['Superior Engine Protection', 'Fuel Efficiency', 'Longer Engine Life']
 
 export const products: Product[] = [
-  {
-    slug: 'shensol-oil-1-litre-black',
-    name: 'Shensol Oil Premium Synthetic 1L',
-    category: 'Retail packs',
-    size: '1 Litre',
-    container: 'Black bottle',
-    image: img1lBlack,
-    alt: 'Shensol Oil Premium Synthetic Engine Oil 1 litre black bottle',
-    description:
-      'Shensol Oil Premium Synthetic Engine Oil in the 1 litre black bottle: the everyday retail pack of the range.',
-    packBenefits: printedBenefits,
-  },
   {
     slug: 'shensol-oil-1-litre-20w-50',
     name: 'Shensol Oil 20W-50 Gasoline 1L',
@@ -118,19 +106,6 @@ export const products: Product[] = [
       'Shensol Oil Premium Synthetic Engine Oil in the 25 litre black jerrycan with a red cap.',
     packBenefits: printedBenefits,
     featured: true,
-  },
-  {
-    slug: 'shensol-oil-25-litre-20w-50',
-    name: 'Shensol Oil 20W-50 Gasoline 25L',
-    category: 'Commercial packs',
-    size: '25 Litres',
-    container: 'White jerrycan',
-    image: img25lWhite,
-    alt: 'Shensol Oil Premium Synthetic Engine Oil 20W-50 Gasoline 25 litre white jerrycan',
-    description:
-      'Shensol Oil Premium Synthetic Engine Oil, grade 20W-50 for gasoline engines, in the 25 litre white jerrycan.',
-    grade: '20W-50',
-    fuel: 'Gasoline',
   },
   // {
   //   slug: 'shensol-oil-half-drum',

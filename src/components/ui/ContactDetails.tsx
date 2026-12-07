@@ -36,8 +36,6 @@ export function ContactDetails({ dark, showWhatsApp = true }: { dark?: boolean; 
         </Row>
         <Row dark={dark} label="Telephone" icon={<Phone className="h-5 w-5" aria-hidden="true" />}>
           <a href={`tel:${company.phone.value.replace(/\s/g, '')}`} className={link}>{company.phone.value}</a>
-          <span aria-hidden="true" className="mx-2 opacity-40">/</span>
-          <a href={`tel:${company.phoneAlt.value.replace(/\s/g, '')}`} className={link}>{company.phoneAlt.value}</a>
         </Row>
         <Row dark={dark} label="Office address" icon={<MapPin className="h-5 w-5" aria-hidden="true" />}>
           <FieldText field={company.address} dark={dark} />

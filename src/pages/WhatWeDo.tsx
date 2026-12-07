@@ -11,16 +11,20 @@ import { HowItWorks } from '@/components/whatwedo/HowItWorks'
 import { QualityHighlights } from '@/components/whatwedo/QualityHighlights'
 import { operations, services } from '@/data/content'
 import { cn } from '@/lib/cn'
-import fuelTransport from '@/assets/company/fuel-transport.webp'
+import fuelTransport from '@/assets/company/tanker-truck.webp'
 import storage from '@/assets/company/energy-storage.webp'
 import solarHome from '@/assets/company/solar-home.webp'
 import leaf from '@/assets/company/leaf-hand.webp'
 import equipment from '@/assets/company/petroleum-equipment.jpg'
 
 /** Imagery per service. Shensol has none here: Shensol has its own showcase below. */
-const serviceImages: Record<string, { src: string; alt: string; w: number; h: number; tall?: boolean }[]> = {
+const serviceImages: Record<
+  string,
+  { src: string; alt: string; w: number; h: number; tall?: boolean; wide?: boolean }[]
+> = {
   /* tall: crops the wide tanker photo to a taller frame (16:9) so it is not a thin strip on desktop and mobile */
-  petroleum: [{ src: fuelTransport, alt: 'Trans-Atlantic Energies tanker truck carrying petroleum products', w: 2052, h: 766, tall: true }],
+  /* wide: gives the image a wider column on desktop (7 of 12 columns instead of 5) */
+    petroleum: [{ src: fuelTransport, alt: 'Trans-Atlantic Energies tanker truck carrying petroleum products', w: 2052, h: 766, wide: true }],
   equipment: [{ src: equipment, alt: 'Petroleum equipment: fuel dispensing pump, storage tanks, pipes and valves', w: 800, h: 560 }],
   generation: [{ src: storage, alt: 'Battery energy storage unit beside a solar panel', w: 612, h: 339 }],
   'green-energy': [
@@ -45,10 +49,16 @@ export default function WhatWeDo() {
       {mainServices.map((s, i) => {
         const images = serviceImages[s.id] ?? []
         const flip = i % 2 === 1
+        const wide = images.some((img) => img.wide)
         return (
           <Section key={s.id} id={s.id} tone={flip ? 'mist' : 'white'} labelledBy={`${s.id}-title`} className="scroll-mt-24">
             <div className="grid items-center gap-12 lg:grid-cols-12">
-              <div className={cn(images.length ? 'lg:col-span-7' : 'lg:col-span-8', flip && images.length > 0 && 'lg:order-2')}>
+              <div
+                className={cn(
+                  images.length ? (wide ? 'lg:col-span-5' : 'lg:col-span-7') : 'lg:col-span-8',
+                  flip && images.length > 0 && 'lg:order-2',
+                )}
+              >
                 <Reveal>
                   <span className="grid h-16 w-16 place-items-center rounded-2xl bg-brand-sky text-brand-blue">
                     <s.icon className="h-8 w-8" aria-hidden="true" />
@@ -79,7 +89,7 @@ export default function WhatWeDo() {
               </div>
 
               {images.length > 0 && (
-                <Reveal kind={flip ? 'left' : 'right'} className={cn('lg:col-span-5', flip && 'lg:order-1')}>
+                <Reveal kind={flip ? 'left' : 'right'} className={cn(wide ? 'lg:col-span-7' : 'lg:col-span-5', flip && 'lg:order-1')}>
                   <div className="space-y-4">
                     {images.map((img) => (
                       <img key={img.src} src={img.src} alt={img.alt} width={img.w} height={img.h} loading="lazy" className={cn('w-full rounded-[2rem] object-cover shadow-lift', img.tall ? 'aspect-[2/1] lg:aspect-[16/9]' : 'h-auto')} />

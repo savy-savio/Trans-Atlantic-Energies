@@ -139,7 +139,7 @@ export default function ProductDetail() {
             <Reveal delay={0.05} className="mt-10 flex flex-wrap gap-3">
               <Button to={`/contact?product=${product.slug}`} size="lg">Enquire about this product</Button>
               <Button
-                href={whatsappLink(`Hello Shensol Oil, I would like to enquire about: ${product.name} (${product.size}).`)}
+                href={whatsappLink(`Trans-Atlantic Energies, I would like to enquire about: ${product.name} (${product.size}).`)}
                 external
                 size="lg"
                 variant="outlineDark"

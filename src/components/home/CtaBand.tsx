@@ -32,7 +32,6 @@ export function CtaBand() {
               <Phone className="h-5 w-5 shrink-0 text-brand-red" aria-hidden="true" />
               <div className="flex flex-wrap gap-x-4 font-display text-xl font-semibold tracking-wide sm:text-2xl">
                 <a href={`tel:${company.phone.value}`} className="focus-ring hover:text-brand-red">{company.phone.value}</a>
-                <a href={`tel:${company.phoneAlt.value}`} className="focus-ring hover:text-brand-red">{company.phoneAlt.value}</a>
               </div>
             </div>
           </Reveal>
