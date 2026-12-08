@@ -3,10 +3,12 @@ import { PageHero } from '@/components/ui/PageHero'
 import { Section } from '@/components/ui/Section'
 import { Reveal } from '@/components/ui/Reveal'
 import { Button } from '@/components/ui/Button'
+import { Seo } from '@/components/layout/Seo'
 
 export default function Careers() {
   return (
     <>
+      <Seo title="Careers | Trans-Atlantic Energies" description="Explore career opportunities with Trans-Atlantic Energies and take your career to the next level with an integrated energy company in Nigeria." />
       <PageHero
         title="Careers"
         script="Join our team"

@@ -16,6 +16,7 @@ import storage from '@/assets/company/energy-storage.webp'
 import solarHome from '@/assets/company/solar-home.webp'
 import leaf from '@/assets/company/leaf-hand.webp'
 import equipment from '@/assets/company/petroleum-equipment.jpg'
+import { Seo } from '@/components/layout/Seo'
 
 /** Imagery per service. Shensol has none here: Shensol has its own showcase below. */
 const serviceImages: Record<
@@ -39,6 +40,7 @@ const shensol = services.find((s) => s.id === 'shensol')!
 export default function WhatWeDo() {
   return (
     <>
+      <Seo title="What We Do | Trans-Atlantic Energies" description="Petroleum products, petroleum equipment, power generation, green energy solutions and Shensol Oil lubricants from Trans-Atlantic Energies in Nigeria." />
       <PageHero
         title="What we do"
         script="Our business"

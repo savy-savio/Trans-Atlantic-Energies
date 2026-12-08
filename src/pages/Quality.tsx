@@ -6,6 +6,7 @@ import { Reveal, Stagger, StaggerItem } from '@/components/ui/Reveal'
 import { Button } from '@/components/ui/Button'
 import { journey, mantra, packBenefits } from '@/data/content'
 import { rangeImage } from '@/data/products'
+import { Seo } from '@/components/layout/Seo'
 
 const icons = [ShieldCheck, Fuel, Gauge]
 const journeyIcons = [PackageCheck, Wrench, ClipboardCheck, Truck, Leaf]
@@ -32,6 +33,7 @@ const promises = [
 export default function Quality() {
   return (
     <>
+      <Seo title="Quality and Safety | Trans-Atlantic Energies" description="How Trans-Atlantic Energies protects quality and safety when sourcing, supplying and delivering energy products, including Shensol Oil engine oil." />
       <PageHero
         title="Quality and safety"
         script="Built on trust"

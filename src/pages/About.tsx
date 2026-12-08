@@ -7,6 +7,7 @@ import { Reveal, Stagger, StaggerItem } from '@/components/ui/Reveal'
 // import { Button } from '@/components/ui/Button'
 import { mission, story, values, vision } from '@/data/content'
 import logoMark from '@/assets/brand/logo-mark.png'
+import { Seo } from '@/components/layout/Seo'
 
 const valueIcons: Record<string, LucideIcon> = {
   Integrity: ShieldCheck,
@@ -28,6 +29,7 @@ const approach = [
 export default function About() {
   return (
     <>
+      <Seo title="About Us | Trans-Atlantic Energies" description="Learn about Trans-Atlantic Energies, our mission, vision and values, and how we own and manage the Shensol Oil brand through manufacturing partnerships." />
       <PageHero
         title="About Trans-Atlantic Energies"
         script="Who we are"

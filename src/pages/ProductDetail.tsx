@@ -12,6 +12,7 @@ import { PlaceholderChip } from '@/components/ui/Placeholder'
 import { getProduct, products, relatedProducts, specsFor } from '@/data/products'
 import { whatsappLink } from '@/data/company'
 import NotFound from './NotFound'
+import { Seo } from '@/components/layout/Seo'
 
 const benefitIcons = [ShieldCheck, Fuel, Gauge]
 
@@ -61,6 +62,7 @@ export default function ProductDetail() {
 
   return (
     <>
+      <Seo title={`${product.name} | Trans-Atlantic Energies`} description={product.description.length + 38 <= 160 ? `${product.description} Enquire with Trans-Atlantic Energies.` : product.description} />
       <PageHero
         title={product.name}
         crumbs={[{ label: 'Products', to: '/products' }, { label: product.size }]}

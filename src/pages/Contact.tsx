@@ -8,6 +8,7 @@ import { Reveal } from '@/components/ui/Reveal'
 import { Button } from '@/components/ui/Button'
 import { getProduct } from '@/data/products'
 import { whatsappLink } from '@/data/company'
+import { Seo } from '@/components/layout/Seo'
 
 export default function Contact() {
   const [params] = useSearchParams()
@@ -15,6 +16,7 @@ export default function Contact() {
 
   return (
     <>
+      <Seo title="Contact Us | Trans-Atlantic Energies" description="Contact Trans-Atlantic Energies in Maitama, Abuja about Shensol Oil products, pack sizes and supply. Call, email, WhatsApp or send an enquiry." />
       <PageHero
         title="Contact us"
         script="Get in touch"

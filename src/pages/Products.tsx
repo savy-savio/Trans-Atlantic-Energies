@@ -8,6 +8,7 @@ import { ProductCard } from '@/components/ui/ProductCard'
 // import { ContentNote } from '@/components/ui/Placeholder'
 import { categories, products, type ProductCategory } from '@/data/products'
 import { cn } from '@/lib/cn'
+import { Seo } from '@/components/layout/Seo'
 // import { Link } from 'react-router-dom'
 
 const tabs: Array<'All' | ProductCategory> = ['All', ...categories]
@@ -22,6 +23,7 @@ export default function Products() {
 
   return (
     <>
+      <Seo title="Shensol Oil Products | Trans-Atlantic Energies" description="Shensol Oil Premium Synthetic Engine Oil in retail packs, commercial packs and bulk drums, from 1 litre to 200 litres. Browse the range and enquire." />
       <PageHero
         title="Our products"
         script="The range"
